@@ -1,0 +1,21 @@
+[package]
+name = "vfhe"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+debug-hardness = ["rokoko/debug-hardness"]
+
+[dependencies]
+rokoko = { git = "https://github.com/lattice-arguments/rokoko", rev = "0ff9fa4" }
+rand = "0.9.2"
+rand_distr = "0.5"
+mimalloc = "0.1"
+
+[profile.dev]
+opt-level = 3
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1

@@ -1,0 +1,3 @@
+[submodule "scripts/estimator"]
+	path = scripts/estimator
+	url = https://github.com/malb/lattice-estimator

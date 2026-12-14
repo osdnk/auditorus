@@ -1,0 +1,5 @@
+[build]
+rustflags = ["-C", "target-cpu=native"]
+
+[env]
+ROKOKO_RING = "rings/n128_d4.toml"
